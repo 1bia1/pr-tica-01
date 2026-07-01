@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Formulário do acampamento AUJE</h1>
+    <form>
+      <label for="nome">nome:</label>
+      <input type="text" name="nome" id="nome" placeholder="digite seu nome" required>
+---------
+    <label for="Email">Email:</label>
+    <input type="email" name="Email" id="Email" placeholder="digite seu Email" required>
+
+-----------
+    <label for="data-nascimento">data de nascimento:</label>
+    <input type="date" name="data-nascimento" id="data-nascimento" required>
+------
+    <label for="cidade">cidade:</label>
+    <select name="cidade" id="cidade" required> 
+        <option>Londrina</option> 
+        <option>Maringá</option>
+        <option>Curitiba</option>
+        <option>Sertaneja</option>
+
+    </select>
+----------------
+    <label for="encontro">você fez o último encontro?</label>
+    <input type="radio" name="encontro" id="encontro" required>
+    SIM
+    <input type="radio" name="encontro" id="encontro" required>
+    NÃO 
+---------------
+
+    <label>Você tem alguma alergia?</label>
+    <input type="radio" name="alergia" id="alergia" required>
+    SIM
+    <input type="radio" name="alergia" id="alergia" placeholder="escrev aqui">
+    NÃO
+     
+    <label for=""> qual alergia?</label>
+    <input type="text" name="alergia" id="alergia">
+
+    <label>
+     <input type="checkbox" name="termos" id="termos" required>
+     aceito os termos 
+    </label>
+--
+<label for="cair">qual das equipes você gostaria de cair?</label>
+    <input type="radio" name="cair" id="cair">
+    VERMELHA 
+    <input type="radio" name="cair" id="cair">
+    AZUL
+    <input type="radio" name="cair" id="cair">
+    AMARELO
+    <input type="radio" name="cair" id="cair">
+    VERDE
+
+    -----------
+    <label>OBSERVAÇÃO: </label>
+    <textarea name="observaçao" id="observaçao" placeholder="deixe aqui seu comentário" required></textarea>
+
+    <button type="submit">cadastrar</button>
+
+    </form>
+</body>
+</html>
